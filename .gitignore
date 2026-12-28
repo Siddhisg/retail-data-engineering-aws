@@ -1,0 +1,28 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+.venv-1/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets and credentials
+.env
+*.pem
+*.key
+credentials
+
+# Temporary files
+*.tmp
+*.log
+
+# Local datasets
+data/Online Retail II/
+outputs/retail_staging/
