@@ -17,6 +17,9 @@ The pipeline focuses on data ingestion, data profiling, data quality validation,
 
 ## Project Architecture
 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/0029d4b2-7a42-498f-bd04-daacee8b4f7e" />
+
+
 The pipeline follows a layered data processing approach:
 
 1. **Source:** Historical Online Retail II dataset and incremental Excel batches.
