@@ -1,0 +1,11 @@
+check,value
+total_rows,1067371
+exact_duplicate_rows,34335
+missing_customer_ids,243007
+missing_descriptions,4382
+negative_quantity_rows,22950
+zero_quantity_rows,0
+negative_price_rows,5
+zero_price_rows,6202
+missing_stock_codes,0
+missing_invoice_dates,0

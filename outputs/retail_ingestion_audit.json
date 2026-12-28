@@ -1,0 +1,40 @@
+{
+  "project": "NorthStar Retail",
+  "run_timestamp_utc": "2026-10-23T09:19:35.526153+00:00",
+  "source_file": "online_retail_II.xlsx",
+  "staging_file": "C:\\Users\\Siddhi\\OneDrive\\Desktop\\data engineering\\NorthStarRetail\\outputs\\retail_staging.csv",
+  "status": "PASS",
+  "source_rows": 1067371,
+  "staging_rows": 1067371,
+  "row_count_difference": 0,
+  "row_count_check_passed": true,
+  "sheet_row_count_checks": {
+    "Year 2009-2010": {
+      "source_rows": 525461,
+      "staging_rows": 525461,
+      "passed": true
+    },
+    "Year 2010-2011": {
+      "source_rows": 541910,
+      "staging_rows": 541910,
+      "passed": true
+    }
+  },
+  "invalid_source_labels": 0,
+  "missing_columns": [],
+  "unexpected_columns": [],
+  "data_quality_metrics": {
+    "missing_invoice": 0,
+    "missing_stock_code": 0,
+    "missing_description": 4382,
+    "missing_customer_id": 243007,
+    "missing_invoice_date": 0,
+    "negative_quantity_rows": 22950,
+    "negative_price_rows": 5,
+    "zero_price_rows": 6202,
+    "exact_duplicate_rows": 34335
+  },
+  "quantity_sum": 10608492.0,
+  "quantity_times_price_sum": 19287250.568,
+  "note": "Quality metrics are diagnostic only. No rows were cleaned or deleted. Quantity-times-price is not necessarily recognised revenue."
+}
